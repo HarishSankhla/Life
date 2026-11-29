@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101714">
+<meta name="description" content="The Life of Harish — a personal journal of mountain roads, meaningful moments, work, and the places still waiting to be explored.">
+<title>The Life of Harish — A life beyond the ordinary</title>
+<style>
+:root{--bg:#101714;--panel:#18221e;--paper:#eee9dc;--muted:#aeb9b0;--accent:#c7a878;--line:rgba(238,233,220,.14);--serif:Georgia,"Times New Roman",serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--paper);font-family:var(--sans);line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.eyebrow{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:700}.serif{font-family:var(--serif);font-weight:400;letter-spacing:-.035em}.nav{position:absolute;top:0;left:0;right:0;z-index:5;border-bottom:1px solid rgba(255,255,255,.15)}.nav-inner{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{font-family:var(--serif);font-size:1.4rem;letter-spacing:.03em}.brand span{color:var(--accent)}.nav-links{display:flex;gap:28px;font-size:.78rem;color:#e0e3dc}.nav-links a{opacity:.8;transition:.2s}.nav-links a:hover{opacity:1;color:var(--accent)}.menu-btn{display:none;background:none;border:1px solid var(--line);color:var(--paper);padding:8px 12px;border-radius:3px}
+.hero{min-height:780px;min-height:100svh;position:relative;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(7,14,12,.82),rgba(7,14,12,.28) 65%,rgba(7,14,12,.18)),linear-gradient(0deg,#101714 0%,transparent 38%),url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=2200&q=88') center 48%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,10,8,.28),transparent 30%,rgba(5,10,8,.08));pointer-events:none}.hero-content{position:relative;z-index:1;padding-top:85px;max-width:760px}.hero-kicker{display:flex;align-items:center;gap:12px;margin-bottom:24px}.hero-kicker:before{content:"";width:42px;height:1px;background:var(--accent)}h1{font-size:clamp(4rem,10vw,8.8rem);line-height:.88;margin:0 0 26px;font-weight:400;letter-spacing:-.065em}.hero h1 em{color:var(--accent);font-style:italic}.hero-sub{font-size:clamp(1rem,2vw,1.25rem);color:#e1e4dd;max-width:510px;margin:0 0 34px}.actions{display:flex;gap:13px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:13px 19px;border:1px solid rgba(238,233,220,.55);font-size:.76rem;letter-spacing:.08em;text-transform:uppercase;transition:.25s}.btn.primary{background:var(--paper);color:#15201b;border-color:var(--paper)}.btn:hover{transform:translateY(-3px);border-color:var(--accent)}.hero-meta{position:absolute;z-index:1;bottom:42px;right:max(22px,calc((100vw - 1160px)/2));font-size:.68rem;letter-spacing:.16em;text-transform:uppercase;color:#d6ddd4;writing-mode:vertical-rl}
+.scroll-cue{position:absolute;z-index:1;bottom:38px;left:max(22px,calc((100vw - 1160px)/2));font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:#d6ddd4;display:flex;align-items:center;gap:12px}.scroll-cue:before{content:"";height:44px;width:1px;background:var(--accent)}
+section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:48px}.section-head h2{font-size:clamp(2.6rem,5vw,4.6rem);line-height:.98;margin:12px 0 0}.section-head p{max-width:350px;color:var(--muted);font-size:.9rem;margin:0}
+.intro-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:80px;align-items:center}.intro-copy h2{font-size:clamp(2.8rem,5vw,5rem);line-height:1;margin:15px 0 25px}.intro-copy p{color:var(--muted);max-width:590px}.intro-quote{font-family:var(--serif);font-style:italic;font-size:1.55rem;color:#e8dfcf;border-left:1px solid var(--accent);padding:8px 0 8px 25px;margin-top:32px}.intro-image{height:510px;position:relative;background:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1100&q=85') center/cover}.intro-image:after{content:"";position:absolute;inset:16px;border:1px solid rgba(255,255,255,.42)}.image-caption{position:absolute;bottom:28px;left:28px;z-index:1;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}
+.dark-band{background:#17211c}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.stat{padding:28px 0;border-top:1px solid var(--line)}.stat strong{display:block;font-family:var(--serif);font-size:3.5rem;font-weight:400;color:var(--accent);line-height:1}.stat span{display:block;color:var(--muted);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;margin-top:12px}
+.travel{background:#eee9dc;color:#17211c}.travel .eyebrow{color:#806644}.travel .section-head p{color:#647068}.travel .section-head h2{color:#17211c}.travel-intro{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:32px}.travel-intro p{max-width:460px;color:#5e6a61;font-size:.9rem}.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}.filter{border:1px solid #c8c5b8;background:transparent;color:#344239;padding:8px 13px;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.filter.active,.filter:hover{background:#17211c;color:#f1ecdf;border-color:#17211c}.places{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.place{position:relative;min-height:235px;overflow:hidden;background:#39483e;color:#fff;isolation:isolate}.place:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(5,12,9,.8),transparent 70%),var(--photo) center/cover;transition:transform .5s;z-index:-1}.place:hover:before{transform:scale(1.06)}.place-content{position:absolute;left:18px;right:18px;bottom:17px}.place small{font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;color:#e2cba7}.place h3{font-family:var(--serif);font-size:1.65rem;font-weight:400;margin:4px 0 0}.place.hidden{display:none}
+.ride{position:relative;min-height:540px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(9,16,13,.92),rgba(9,16,13,.42)),url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=2000&q=85') center/cover}.ride-copy{max-width:650px;padding:90px 0}.ride h2{font-size:clamp(3.2rem,7vw,6.5rem);line-height:.92;margin:16px 0 22px}.ride p{color:#d1d8d0;max-width:480px}.ride .outline{margin-top:18px}
+.chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.chapter{background:var(--bg);padding:30px;min-height:235px}.chapter .num{color:var(--accent);font-size:.7rem;letter-spacing:.15em}.chapter h3{font-family:var(--serif);font-size:1.8rem;font-weight:400;margin:20px 0 10px}.chapter p{font-size:.85rem;color:var(--muted);margin:0}
+.timeline{max-width:760px;margin:0 auto}.event{display:grid;grid-template-columns:120px 1fr;gap:28px;padding:26px 0;border-top:1px solid var(--line)}.event time{font-size:.72rem;letter-spacing:.12em;color:var(--accent);padding-top:6px}.event h3{font-family:var(--serif);font-size:1.6rem;font-weight:400;margin:0 0 5px}.event p{color:var(--muted);font-size:.86rem;margin:0}
+.future{background:#17211c}.future-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.dream{border:1px solid var(--line);padding:24px;min-height:145px;display:flex;flex-direction:column;justify-content:space-between}.dream span{color:var(--accent);font-size:.65rem;letter-spacing:.15em;text-transform:uppercase}.dream h3{font-family:var(--serif);font-weight:400;font-size:1.7rem;margin:20px 0 0}
+footer{padding:65px 0 28px;background:#0b100e}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:end;padding-bottom:50px}.footer-top h2{font-family:var(--serif);font-size:clamp(2.7rem,6vw,5.3rem);font-weight:400;line-height:.95;margin:14px 0 0}.footer-top p{color:var(--muted);max-width:300px;font-size:.85rem}.footer-bottom{border-top:1px solid var(--line);padding-top:20px;display:flex;justify-content:space-between;color:#89968d;font-size:.68rem;letter-spacing:.08em}
+@media(max-width:800px){.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#111a16;padding:22px;flex-direction:column;gap:18px}.nav-links.open{display:flex}.menu-btn{display:block}.hero{min-height:760px;background-position:58% center}.hero-meta{display:none}.intro-grid{grid-template-columns:1fr;gap:35px}.intro-image{height:390px}.section-head,.travel-intro{display:block}.section-head p{margin-top:18px}.places{grid-template-columns:repeat(2,1fr)}.chapters{grid-template-columns:1fr}.chapter{min-height:180px}.future-grid{grid-template-columns:repeat(2,1fr)}.stats{gap:12px}.stat strong{font-size:2.8rem}}
+@media(max-width:480px){.wrap{width:min(100% - 32px,1160px)}section{padding:78px 0}.hero{min-height:720px}.hero-content{padding-top:70px}h1{font-size:4.25rem}.hero-sub{font-size:1rem}.scroll-cue{bottom:24px}.places{gap:8px}.place{min-height:190px}.place-content{left:13px;bottom:13px}.place h3{font-size:1.35rem}.stats{grid-template-columns:1fr 1fr}.stat:last-child{grid-column:span 2}.event{grid-template-columns:78px 1fr;gap:14px}.future-grid{grid-template-columns:1fr 1fr}.dream{padding:17px;min-height:130px}.dream h3{font-size:1.4rem}.footer-top{display:block}.footer-top p{margin-top:25px}.footer-bottom{display:block}.footer-bottom span{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="wrap nav-inner">
+  <a class="brand" href="#top">HARISH<span>.</span></a>
+  <nav class="nav-links" id="navLinks">
+    <a href="#story">MY STORY</a><a href="#travels">TRAVEL JOURNAL</a><a href="#ride">THE RIDE</a><a href="#chapters">CHAPTERS</a><a href="#future">WISHLIST</a>
+  </nav>
+  <button class="menu-btn" id="menuBtn" aria-label="Open navigation">MENU</button>
+</div></header>
+<main>
+<section class="hero" id="top">
+  <div class="wrap hero-content">
+    <div class="hero-kicker eyebrow">A personal journal · Est. 1999</div>
+    <h1 class="serif">The Life<br>of <em>Harish.</em></h1>
+    <p class="hero-sub">A life beyond the ordinary. Collecting roads, stories, experiences and moments worth remembering.</p>
+    <div class="actions"><a class="btn primary" href="#travels">Explore my journey <span>↗</span></a><a class="btn" href="#story">Get to know me <span>↓</span></a></div>
+  </div>
+  <div class="scroll-cue">Scroll to explore</div><div class="hero-meta">Dream · Work · Wander · Repeat</div>
+</section>
+
+<section id="story"><div class="wrap intro-grid">
+  <div class="intro-copy"><div class="eyebrow">01 / A little about me</div>
+    <h2 class="serif">Not just a destination.<br><em style="color:var(--accent)">A way of living.</em></h2>
+    <p>I'm Harish — a professional by weekday, an explorer whenever the road calls, and a curious mind always looking for something new to learn. I believe life is made richer by the people we love, the work we put into the world, and the places that take our breath away.</p>
+    <p>From the rhythms of everyday work to winding roads in the Himalayas, every chapter has something to teach me.</p>
+    <div class="intro-quote">“Some of the best memories begin where the road starts getting interesting.”</div>
+  </div>
+  <div class="intro-image"><div class="image-caption">Somewhere between here and there</div></div>
+</div></section>
+
+<section class="dark-band"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">02 / The journey so far</div><h2 class="serif">Life in a few numbers.</h2></div><p>Not a measure of success. Just little markers of a life that's moving, learning and exploring.</p></div>
+  <div class="stats">
+    <div class="stat"><strong>17+</strong><span>Places explored*</span></div>
+    <div class="stat"><strong>1</strong><span>Beautiful life to live</span></div>
+    <div class="stat"><strong>∞</strong><span>Roads still calling</span></div>
+  </div>
+  <p style="font-size:.68rem;color:#7f8d83;margin-top:15px">*Destinations and landmarks shared so far; some are part of the same trip.</p>
+</div></section>
+
+<section class="travel" id="travels"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">03 / Miles & memories</div><h2 class="serif">The travel journal.</h2></div><p>Mountains, riverside villages, winding roads and quiet corners. These are some of the places that have become part of my story.</p></div>
+  <div class="filters" id="filters">
+    <button class="filter active" data-filter="all">All places</button><button class="filter" data-filter="himachal">Himachal</button><button class="filter" data-filter="uttarakhand">Uttarakhand</button><button class="filter" data-filter="rajasthan">Rajasthan</button>
+  </div>
+  <div class="places">
+    <article class="place" data-region="himachal" style="--photo:url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Kullu Valley · Himachal</small><h3>Manali & Kullu</h3></div></article>
+    <article class="place" data-region="himachal" style="--photo:url('https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Lahaul · Himachal</small><h3>Atal Tunnel & Sissu</h3></div></article>
+    <article class="place" data-region="himachal" style="--photo:url('https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Parvati Valley · Himachal</small><h3>Kasol & Tosh</h3></div></article>
+    <article class="place" data-region="himachal" style="--photo:url('https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Parvati Valley · Himachal</small><h3>Pulga Village</h3></div></article>
+    <article class="place" data-region="himachal" style="--photo:url('https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Himachal Pradesh</small><h3>Shimla & Kufri</h3></div></article>
+    <article class="place" data-region="himachal" style="--photo:url('https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Himachal Pradesh</small><h3>Narkanda & Hatu Peak</h3></div></article>
+    <article class="place" data-region="himachal" style="--photo:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Kangra · Himachal</small><h3>Dharamshala & McLeodganj</h3></div></article>
+    <article class="place" data-region="uttarakhand" style="--photo:url('https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Uttarakhand</small><h3>Mussoorie</h3></div></article>
+    <article class="place" data-region="uttarakhand" style="--photo:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Uttarakhand</small><h3>Rishikesh</h3></div></article>
+    <article class="place" data-region="rajasthan" style="--photo:url('https://images.unsplash.com/photo-1477587458883-47145ed94245?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Rajasthan</small><h3>Udaipur</h3></div></article>
+    <article class="place" data-region="rajasthan" style="--photo:url('https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=700&q=85')"><div class="place-content"><small>Rajasthan</small><h3>Mount Abu</h3></div></article>
+  </div>
+  <p style="font-size:.7rem;color:#758076;margin-top:22px">The photographs are illustrative placeholders. Your own travel photographs will make this journal truly yours.</p>
+</div></section>
+
+<section class="ride" id="ride"><div class="wrap ride-copy">
+  <div class="eyebrow">04 / The mountain rider</div>
+  <h2 class="serif">Let the road<br><em style="color:var(--accent)">set you free.</em></h2>
+  <p>There's a different kind of excitement in riding through the mountains — the changing air, the turns, the views that appear without warning. Sometimes the journey is the whole point.</p>
+  <a class="btn outline" href="#future">Roads on my mind <span>↗</span></a>
+</div></section>
+
+<section id="chapters"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">05 / The many sides</div><h2 class="serif">Different chapters.<br>One life.</h2></div><p>A few things that shape who I am — and the person I'm still becoming.</p></div>
+  <div class="chapters">
+    <article class="chapter"><span class="num">01 — THE PROFESSIONAL</span><h3>Work with purpose.</h3><p>Working in the Accounts section at Food Corporation of India. Learning the details, understanding the bigger picture, and growing with every responsibility.</p></article>
+    <article class="chapter"><span class="num">02 — THE FAMILY MAN</span><h3>People are home.</h3><p>Family, Aarti, shared plans and ordinary days that become extraordinary memories. The best journeys are even better when shared.</p></article>
+    <article class="chapter"><span class="num">03 — THE CURIOUS MIND</span><h3>Always learning.</h3><p>Interested in finance, technology, practical ideas and finding better ways to do things. Curiosity keeps life moving.</p></article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">06 / Moments that matter</div><h2 class="serif">A timeline in progress.</h2></div><p>Some dates mark a beginning. Others remind us how far we've travelled.</p></div>
+  <div class="timeline">
+    <div class="event"><time>EDUCATION</time><div><h3>The foundation</h3><p>B.Com and M.Com — the beginning of a journey in accounts, finance and learning.</p></div></div>
+    <div class="event"><time>31 JUL 2023</time><div><h3>A professional beginning</h3><p>Joined the Food Corporation of India and began a new chapter in public-sector service.</p></div></div>
+    <div class="event"><time>06 NOV 2025</time><div><h3>A new chapter together</h3><p>Married Aarti. A new adventure, with a favourite person beside me.</p></div></div>
+    <div class="event"><time>2026 →</time><div><h3>The story continues</h3><p>More roads to ride, places to discover, skills to learn and memories to make.</p></div></div>
+  </div>
+</div></section>
+
+<section class="future" id="future"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">07 / The not-yet list</div><h2 class="serif">Places still calling.</h2></div><p>A bucket list isn't a checklist. It's a collection of possibilities for the next chapter.</p></div>
+  <div class="future-grid">
+    <article class="dream"><span>Himachal Pradesh</span><h3>Spiti Valley</h3></article>
+    <article class="dream"><span>Himachal Pradesh</span><h3>Chandratal Lake</h3></article>
+    <article class="dream"><span>High Himalayas</span><h3>Leh–Ladakh</h3></article>
+    <article class="dream"><span>Himalayan roads</span><h3>Zanskar Valley</h3></article>
+    <article class="dream"><span>Himachal Pradesh</span><h3>Tirthan Valley</h3></article>
+    <article class="dream"><span>North-East India</span><h3>Meghalaya</h3></article>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="footer-top"><div><div class="eyebrow">The story is still being written</div><h2>See you down<br>the road.</h2></div><p>Thanks for stopping by. Here's to meaningful work, open roads, good people and a life full of stories.</p></div>
+  <div class="footer-bottom"><span>© <span id="year"></span> THE LIFE OF HARISH</span><span>MADE OF MILES & MEMORIES · INDIA</span></div>
+</div></footer>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>{navLinks.classList.toggle('open');menuBtn.textContent=navLinks.classList.contains('open')?'CLOSE':'MENU'});
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.textContent='MENU'}));
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));btn.classList.add('active');const f=btn.dataset.filter;document.querySelectorAll('.place').forEach(card=>card.classList.toggle('hidden',f!=='all'&&card.dataset.region!==f))}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
